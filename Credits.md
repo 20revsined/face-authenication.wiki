@@ -1,0 +1,3 @@
+I would like to thank the user, athupln, for making this repository available. If you have any questions regarding this repository be sure to check out the original repository at https://github.com/athulpn/face-authenication. You can also look at the link https://medium.com/@athul929/building-a-facial-recognition-system-with-facenet-b9c249c2388a for an article explaining how the repository works.
+
+Again, thank you so much athupln!
